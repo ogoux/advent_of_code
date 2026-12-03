@@ -1,7 +1,7 @@
 PROGRAM day_1_a
 
    USE data_loader, ONLY : &
-      & load_data
+      & load_int
 
    USE advent_library, ONLY : &
       & heapsort
@@ -28,7 +28,7 @@ PROGRAM day_1_a
    CHARACTER(LEN=32) :: &
       & c_filename = 'ID_list.txt'
 
-   CALL load_data( &
+   CALL load_int( &
       & c_filename, &
       & i_id_list, &
       & i_size )
